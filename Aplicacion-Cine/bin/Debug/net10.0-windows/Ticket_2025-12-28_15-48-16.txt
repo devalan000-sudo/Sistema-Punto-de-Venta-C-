@@ -1,0 +1,12 @@
+
+            ======================================
+                        TICKET DE CINE
+            ======================================
+            Fecha:    28/12/2025 15:48:16
+            Pelicula: Spider-Man 2
+            Sala: 2D
+            CategoriaAdulto
+            Asientos: 2
+            Total:    $100.00
+            ======================================
+                      DISFRUTE LA FUNCION

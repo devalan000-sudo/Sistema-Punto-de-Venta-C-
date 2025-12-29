@@ -1,0 +1,12 @@
+
+            ======================================
+                        TICKET DE CINE
+            ======================================
+            Fecha:    28/12/2025 15:48:05
+            Pelicula: Spider-Man 2
+            Sala: 3D
+            CategoriaEstudiante(15%)
+            Asientos: 2
+            Total:    $102.00
+            ======================================
+                      DISFRUTE LA FUNCION

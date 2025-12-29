@@ -1,0 +1,12 @@
+
+            ======================================
+                        TICKET DE CINE
+            ======================================
+            Fecha:    28/12/2025 15:48:27
+            Pelicula: Batman
+            Sala: 2D
+            CategoriaAdulto
+            Asientos: 2
+            Total:    $110.00
+            ======================================
+                      DISFRUTE LA FUNCION
